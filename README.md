@@ -17,7 +17,7 @@ little further than I did.
 
 ## What I work with
 
-![My inventory. Data: Python, SQL, PostgreSQL, SQL Server, Power BI. MLOps: MLflow, Docker, Terraform, Azure, FastAPI. Playing with: LangGraph, OR-Tools, Claude, LLM evaluation.](assets/toolbox.svg)
+![My inventory. Data: Python, SQL, Databricks, Unity Catalog, Power BI. MLOps: MLflow, Terraform, Azure. Playing with: LangGraph, Genie Agent, OR-Tools, Claude, LLM evaluation.](assets/toolbox.svg)
 
 ## Saved games
 
